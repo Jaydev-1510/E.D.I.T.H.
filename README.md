@@ -13,7 +13,7 @@
   <path d="M75 46.5C74.7239 46.5 74.5 46.2761 74.5 46V1C74.5 0.723858 74.7239 0.5 75 0.5H129C137 0.5 137 7.5 137 7.5V39.5C137 39.5 137 46.5 129 46.5H75ZM82.5 7.5C82.2239 7.5 82 7.72386 82 8V39C82 39.2761 82.2239 39.5 82.5 39.5H129.484C130.043 39.5 130.493 39.0427 130.484 38.4844L130.015 8.48438C130.007 7.93825 129.562 7.5 129.016 7.5H82.5Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" stroke="white"/>
   <path d="M281.5 46V39C281.5 38.7239 281.724 38.5 282 38.5H287C287.276 38.5 287.5 38.7239 287.5 39V46C287.5 46.2761 287.276 46.5 287 46.5H282C281.724 46.5 281.5 46.2761 281.5 46Z" fill="white" stroke="white"/>
   </svg>
-  
+
 Even dead I'm the hero.
 </h1/>
 
@@ -53,7 +53,6 @@ A simple 2 layer board design for cheaper production
 
 <img width="2160" height="1158" alt="PCB_Bottom" src="https://github.com/user-attachments/assets/fbf9df28-8f63-4c6c-81d1-ebbfcc060f96" />
 
-
 ## 3D images
 
 <img width="3322" height="1820" alt="PCB3D" src="https://github.com/user-attachments/assets/00051035-64d4-45f9-a044-f66154cd65b7" />
@@ -62,13 +61,13 @@ A simple 2 layer board design for cheaper production
 
 ## BOM
 
-| Item | Link | Price |
-| --------------------------- | --------------------------------------------------- | ------------------ |
-| JLCPCB | [JLC PCB Fabrication](https://jlcpcb.com/) | $2.00 |
-| JLCPCB Assembly| [JLC PCB Assembly](https://jlcpcb.com/pcb-assembly) | $83.95 |
-| JLC3DP | [JLC 3D Printing](https://jlc3dp.com/) | $1.06 |
-| Shipping | | $9.50|
-| **Total** | | **$96.51** |
+| Item            | Link                                                | Price      |
+| --------------- | --------------------------------------------------- | ---------- |
+| JLCPCB          | [JLC PCB Fabrication](https://jlcpcb.com/)          | $2.00      |
+| JLCPCB Assembly | [JLC PCB Assembly](https://jlcpcb.com/pcb-assembly) | $83.95     |
+| JLC3DP          | [JLC 3D Printing](https://jlc3dp.com/)              | $1.06      |
+| Shipping        |                                                     | $9.50      |
+| **Total**       |                                                     | **$96.51** |
 
 <img width="1489" height="773" alt="image" src="https://github.com/user-attachments/assets/28bdb325-0800-4ea4-9913-84214702de9b" />
 

@@ -7,13 +7,12 @@ total_time: "10h 30m"
 ---
 
 # December 19, 2026: Got time today to speed run the schematic
+
 <!-- fabricate:entry 6914 -->
 
 Earlier I built the project [Bitkey](https://github.com/Jaydev-1510/BitKey). It uses RP2354 (RP2350 + built in Flash) which allowed me to make it very compact. It literally saved my life when I was locked out of my GitHub due to missing 2FA methods. I had lost hope of recovering gh account but I remembered I have added it as passkey for gh, my Mac didn't recognize it but my phone did and I got gh back. It made realize its value.
 
-
 I had to use my MacBook usb hub to attach it to phone, and its then I realize I really need usb -c security key. Also, I was not able to find my Bitkey, so I decided to get this project done asap. I am naming this project E.D.I.T.H because this key is really a hero.
-
 
 Today, I speed ran the schematic, using the earlier components only but a usb c this time. I had used https://lrks.github.io/jlcpcb-economic-parts/ to find JLC basic parts. It was really hard to do hardware after a big break and it was time taking getting used to. I have completed the schematic. Here it is -
 
@@ -22,6 +21,7 @@ Today, I speed ran the schematic, using the earlier components only but a usb c 
 **Total time spent: 2h**
 
 # December 20, 2026: Reviewed and beautified the schematic before routing
+
 <!-- fabricate:entry 7044 -->
 
 I have worked with usb c before. While reviewing I realized it had only one CC pin. I thought it was a problem but then I realized it usb c only 1 side pins are required for low speed transfers as female side has both the side pins.
@@ -41,6 +41,7 @@ Also, I beautified the schematic and added a title. Here:
 **Total time spent: 30m**
 
 # December 21, 2026: Started routing the PCB
+
 <!-- fabricate:entry 7180 -->
 
 okay, finally I have started the best and worst part of PCB designing, routing. I completed the most of the work only power and few capacitors and the led is remaining. I think I have managed to make it even more compact ig then the previous version. this is also be going to a 2 layer board. here the progress:
@@ -63,6 +64,7 @@ also I designed a logo for the silkscreen of the board which is also the banner 
 **Total time spent: 2h 30m**
 
 # December 21, 2026 (entry 2): Completed the PCB!
+
 <!-- fabricate:entry 7237 -->
 
 Completed the routing of the PCB and I discovered something cool in EasyEDA Pro!!!!!
@@ -83,6 +85,7 @@ Also, I think I'll design a 3D shell this time for the key. this time I have use
 **Total time spent: 2h**
 
 # December 22, 2026: Made an enclosure for the PCB
+
 <!-- fabricate:entry 7377 -->
 
 I think I have completed the project itself! Just made this case in onshape and learnt so much new today! Well there is less to tell and more to show. Its a case that snaps onto the PCB covering top while the bottom silkscreen is visible and leaving gap for LED glow which I will show it in a blender render. Also, I am planning to change the blue LED to yellow/golden.
@@ -95,6 +98,7 @@ I think I have completed the project itself! Just made this case in onshape and 
 **Total time spent: 2h 30m**
 
 # December 23, 2026: Completed the project
+
 <!-- fabricate:entry 7489 -->
 
 Added everything from PCB files, 3D renders to production files to the GitHub repository. Also wrote a readme for the project with a custom hero image of the key. I also changed the blue led to gold-yellow colored one for more premium look:
