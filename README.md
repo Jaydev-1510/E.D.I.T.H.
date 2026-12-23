@@ -55,6 +55,8 @@ A simple 2 layer board design for cheaper production
 
 ## 3D images
 
+Onshape link for PCB [enclosure](https://cad.onshape.com/documents/1acde3f174d453721f1a1e53/w/6ae3f841ca7b7bd085f93a05/e/13d7b747782b2b61fdfee21c?renderMode=0&uiState=6b2b94341fb9522060f5689d)
+
 <img width="3322" height="1820" alt="PCB3D" src="https://github.com/user-attachments/assets/00051035-64d4-45f9-a044-f66154cd65b7" />
 
 <img width="3322" height="1820" alt="3D_PCB1_2026-12-23" src="https://github.com/user-attachments/assets/68969e96-2489-46a5-95b0-8ffc225dae31" />
