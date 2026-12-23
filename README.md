@@ -61,13 +61,13 @@ A simple 2 layer board design for cheaper production
 
 ## BOM
 
-| Item            | Link                                                | Price      |
-| --------------- | --------------------------------------------------- | ---------- |
-| JLCPCB          | [JLC PCB Fabrication](https://jlcpcb.com/)          | $2.00      |
-| JLCPCB Assembly | [JLC PCB Assembly](https://jlcpcb.com/pcb-assembly) | $83.95     |
-| JLC3DP          | [JLC 3D Printing](https://jlc3dp.com/)              | $1.06      |
-| Shipping        |                                                     | $9.50      |
-| **Total**       |                                                     | **$96.51** |
+| Item            | Link                                                              | Price      |
+| --------------- | ----------------------------------------------------------------- | ---------- |
+| JLCPCB          | [JLC PCB Fabrication](https://jlcpcb.com/pcb-fabrication/fr4-pcb) | $2.00      |
+| JLCPCB Assembly | [JLC PCB Assembly](https://jlcpcb.com/pcb-assembly)               | $83.95     |
+| JLC3DP          | [JLC 3D Printing](https://jlc3dp.com/3d-printing-quote)           | $1.06      |
+| Shipping        |                                                                   | $9.50      |
+| **Total**       |                                                                   | **$96.51** |
 
 <img width="1489" height="773" alt="image" src="https://github.com/user-attachments/assets/28bdb325-0800-4ea4-9913-84214702de9b" />
 
