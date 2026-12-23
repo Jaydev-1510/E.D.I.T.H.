@@ -60,6 +60,18 @@ A simple 2 layer board design for cheaper production
 
 <img width="3322" height="1820" alt="3D_PCB1_2026-12-23" src="https://github.com/user-attachments/assets/68969e96-2489-46a5-95b0-8ffc225dae31" />
 
+## BOM
+
+| Item | Link | Price |
+| --------------------------- | --------------------------------------------------- | ------------------ |
+| JLCPCB | [JLC PCB Fabrication](https://jlcpcb.com/) | $2.00 |
+| JLCPCB Assembly| [JLC PCB Assembly](https://jlcpcb.com/pcb-assembly) | $83.95 |
+| JLC3DP | [JLC 3D Printing](https://jlc3dp.com/) | $1.06 |
+| Shipping | | $9.50|
+| **Total** | | **$96.51** |
+
+<img width="1489" height="773" alt="image" src="https://github.com/user-attachments/assets/28bdb325-0800-4ea4-9913-84214702de9b" />
+
 ## Disclaimer
 
 This project is for educational and personal security experimentation. Do not use it for real banking or sensitive accounts without proper review. Do not use this for unethical purposes!
